@@ -1,0 +1,6 @@
+{
+  "name": "RefractLab 3D",
+  "description": "Interactive 3D physics simulation of shadow formation, light refraction, and caustic focusing between a movable flashlight and a bottle of water.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
